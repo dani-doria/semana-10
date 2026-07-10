@@ -1,0 +1,14 @@
+¿Qué 2 tareas harías primero?
+
+1. Registrar una incidencia.
+2. Recibir una alerta en Telegram.
+
+¿Por qué son las más importantes?
+
+Porque permiten registrar el problema y notificar rápidamente al responsable.
+
+¿Qué significa que una tarea esté terminada?
+
+Funciona correctamente.
+Fue probada.
+Quedó registrada en Git.

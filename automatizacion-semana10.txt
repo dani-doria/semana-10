@@ -1,0 +1,14 @@
+Evento:
+Nuevo reporte registrado.
+
+Mensaje enviado:
+"Nuevo reporte recibido. Revisar sistema."
+
+Información que no debe enviarse:
+
+- Nombres completos.
+- Cédulas.
+- Direcciones.
+- Teléfonos.
+- Contraseñas.
+- Datos sensibles.
